@@ -44,19 +44,19 @@ The interactive dashboard consists of three analytical pages, each focusing on a
 
 Analyzes ordering behavior, temporal demand distribution, peak ordering hours, cuisine popularity, and weekday/monthly order patterns.
 
-![Order Volume and Demand Patterns](./images/01_Order_Volume_And_Demand_Patterns.jpg)
+![Order Volume and Demand Patterns](./Screenshot/01_Order_Volume_And_Demand_Patterns.jpg)
 
 ### Page 2: Restaurant & Kitchen Preparation Performance
 
 Evaluates restaurant operational efficiency, cuisine-level preparation times, weekday/weekend comparisons, festival impact, and restaurant workload.
 
-![Restaurant and Preparation Performance](./images/02_Restaurant_And_Preparation_Performance.jpg)
+![Restaurant and Preparation Performance](./Screenshot/02_Restaurant_And_Preparation_Performance.jpg)
 
 ### Page 3: Last-Mile Delivery Performance
 
 Examines delivery efficiency through delivery time, traffic conditions, weather impact, delivery distance, vehicle performance, and weekday/weekend comparisons.
 
-![Last-Mile Delivery Performance](./images/03_Last_Mile_Delivery_Performance.jpg)
+![Last-Mile Delivery Performance](./Screenshot/03_Last_Mile_Delivery_Performance.jpg)
 
 ---
 
