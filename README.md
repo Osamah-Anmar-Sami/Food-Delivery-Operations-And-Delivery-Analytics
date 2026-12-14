@@ -1,5 +1,4 @@
 # Food-Delivery-Operations-And-Logistics-Analytics
-# Food Delivery Operations And Logistics Analytics
 
 An interactive **Google Looker Studio** dashboard analyzing **50,000 food delivery orders** to uncover customer demand patterns, restaurant preparation bottlenecks, and last-mile delivery performance.
 
