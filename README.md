@@ -34,8 +34,8 @@ An interactive **Looker Studio** dashboard analyzing **50,000 food delivery orde
 ### Page 2: Restaurant And Preparation Performance
 ![Restaurant and Preparation Performance](./images/02_Restaurant_And_Preparation_Performance.jpg)
 
-### Page 3: Last-Mile Logistics 
-![Last-Mile Logistics and Fleet Performance](./images/03_Last_Mile_Logistics_And_Fleet_Performance.jpg)
+### Page 3: Last-Mile Delivery Performance
+![Last-Mile Logistics and Fleet Performance](./images/03_Last_Mile_Delivery_Performance.jpg)
 
 ---
 
