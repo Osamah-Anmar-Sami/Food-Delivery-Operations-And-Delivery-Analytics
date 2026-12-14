@@ -18,7 +18,7 @@ An interactive **Looker Studio** dashboard analyzing **50,000 food delivery orde
 * **Cuisine Bottlenecks:** **Biryani** (34 min) and **North Indian** (30 min) require more than double the prep time of **Desserts** and **Bakery** items (13 min each).
 * **Kitchen Load Impact:** High restaurant load increases average preparation time to **27 minutes**, compared to **22 minutes** during low-load periods.
 
-### 3. Last-Mile Logistics 
+### 3. Last-Mile Delivery Performance
 * **Delivery Metrics:** Average delivery time is **84 minutes** across **1.31M+ total km** traveled, at an average speed of **31.76 km/h** and a **3.95/5.0** rider rating.
 * **External & Fleet Factors:**
   * **Traffic & Weather:** Severe traffic pushes delivery times to **134 minutes** (vs. 76 min in low traffic), while storms increase average delivery time to **114 minutes** (vs. 77 min in clear weather).
