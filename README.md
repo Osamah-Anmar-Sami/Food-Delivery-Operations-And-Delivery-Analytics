@@ -41,6 +41,6 @@ An interactive **Looker Studio** dashboard analyzing **50,000 food delivery orde
 
 ## 🛠️ Tools & Skills Applied
 * **BI & Visualization:** Google Looker Studio (Scorecards, Time Series, Bar Charts, Paginated Tables, Custom KPIs)
-* **Analytics Focus:** Demand Forecasting, SLA & Bottleneck Analysis, Fleet & Logistics Optimization
+* **Analytics Focus:** Demand Forecasting, Restaurant Performance, Delivery Performance
 
 ---
