@@ -1,5 +1,7 @@
 # Food-Delivery-Operations-And-Delivery-Analytics
 
+[![Data Studio](https://img.shields.io/badge/Data%20Studio-Interactive%20Dashboard-4285F4?logo=looker&logoColor=white)](https://datastudio.google.com/s/jQqog3e2geY)
+
 An interactive **Google Looker Studio** dashboard analyzing **50,000 food delivery orders** to uncover customer demand patterns, restaurant preparation bottlenecks, and last-mile delivery performance.
 
 The project focuses on three operational dimensions: **Order Demand & Volume, Restaurant & Kitchen Performance, and Last-Mile Delivery Operations.**
