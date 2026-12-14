@@ -4,9 +4,24 @@ An interactive **Google Looker Studio** dashboard analyzing **50,000 food delive
 
 The project focuses on three operational dimensions: **Order Demand & Volume, Restaurant & Kitchen Performance, and Last-Mile Delivery Operations.**
 
-🔗 **[Download the Dataset](https://www.kaggle.com/datasets/dharmendrapandit12/food-delivery-time-prediction-dataset)** | 🔗 **[View Live Interactive Dashboard](https://datastudio.google.com/s/rHCiztSoOlw)** | 📄 **[Download Full PDF Report](./End-to-End_Food_Delivery_Operations_&_Performance_Report.pdf)**
+🔗 **[Download the Dataset](https://www.kaggle.com/datasets/dharmendrapandit12/food-delivery-time-prediction-dataset)** | 🔗 **[View Live Interactive Dashboard](https://datastudio.google.com/s/rHCiztSoOlw)** | 📄 **[Download Full PDF Report](./Food%20Delivery%20Operations%20And%20Delivery%20Analytics.pdf)**
 
 ---
+## 🎯 Project Objectives
+
+1. Understand customer ordering patterns and identify peak demand periods.
+2. Identify restaurant preparation bottlenecks across different cuisine categories.
+3. Evaluate the relationship between restaurant workload and preparation time.
+4. Measure last-mile delivery performance across different operating conditions.
+5. Identify the impact of traffic, weather, delivery distance, and vehicle type on delivery time.
+6. Translate operational data into actionable business insights.
+
+---
+ 
+**Dataset Size:** 50,000 Orders  
+**Visualization Platform:** Google Looker Studio  
+**Dashboard Pages:** 3  
+
 
 ## 📊 Executive Summary & Key Insights
 
@@ -83,19 +98,3 @@ Examines delivery efficiency through delivery time, traffic conditions, weather 
 - Comparative Performance Analysis
 
 ---
-
-## 🎯 Project Objectives
-
-1. Understand customer ordering patterns and identify peak demand periods.
-2. Identify restaurant preparation bottlenecks across different cuisine categories.
-3. Evaluate the relationship between restaurant workload and preparation time.
-4. Measure last-mile delivery performance across different operating conditions.
-5. Identify the impact of traffic, weather, delivery distance, and vehicle type on delivery time.
-6. Translate operational data into actionable business insights.
-
----
-
-**Project Type:** Food Delivery Operations & Logistics Analytics  
-**Dataset Size:** 50,000 Orders  
-**Visualization Platform:** Google Looker Studio  
-**Dashboard Pages:** 3  
